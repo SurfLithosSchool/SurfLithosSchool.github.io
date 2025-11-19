@@ -7,7 +7,6 @@
 
 2025 edition
 
-<img src="/docs/assets/images/IMG-20251113-WA0003.jpg" width="500">
 <img src="/docs/assets/images/IMG-20251113-WA0004.jpg" width="500">
 <img src="/docs/assets/images/IMG-20251113-WA0005.jpg" width="500">
 <img src="/docs/assets/images/IMG-20251113-WA0007.jpg" width="500">
