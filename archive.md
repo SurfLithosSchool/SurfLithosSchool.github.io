@@ -6,6 +6,10 @@
 ## Archive
 
 2025 edition
+<img src="/docs/assets/images/IMG-20251113-WA0003.jpg" width="48">
+
+
+
 ![](/docs/assets/images/IMG-20251113-WA0003.jpg)
 ![](/docs/assets/images/IMG-20251113-WA0004.jpg)
 ![](/docs/assets/images/IMG-20251113-WA0005.jpg)
