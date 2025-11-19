@@ -3,5 +3,5 @@
 
 ---
 
-## Lecture notes
+## Archive
 
